@@ -1,0 +1,167 @@
+PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 Win11 Launcher. All rights reserved.
+
+NOTICE: This software and its source code are the proprietary property of the
+copyright holder(s) listed above. This license governs the use, copying,
+modification, and distribution of this software.
+
+By accessing, viewing, downloading, or using this software, you agree to be
+bound by the terms of this license.
+
+────────────────────────────────────────────────────────────────────────────────
+
+1. DEFINITIONS
+
+   "Software" refers to the Win11 Launcher application, including all source
+   code, object code, documentation, resources, assets, configurations, and
+   any associated files contained in this repository.
+
+   "Licensor" refers to the original author(s) and copyright holder(s).
+
+   "You" (or "Your") refers to any individual or legal entity exercising
+   permissions granted by this license.
+
+   "Derivative Work" means any work that is based on, derived from, or
+   incorporates any part of the Software.
+
+   "Commercial Use" means any use intended for or directed toward commercial
+   advantage or monetary compensation.
+
+────────────────────────────────────────────────────────────────────────────────
+
+2. GRANT OF LIMITED RIGHTS
+
+   Subject to the terms of this license, the Licensor grants You a limited,
+   non-exclusive, non-transferable, revocable right to:
+
+   a) VIEW and STUDY the source code of this Software for personal,
+      educational, and non-commercial purposes only.
+
+   b) BUILD and RUN the Software on Your own devices for personal,
+      non-commercial use only.
+
+   c) FORK this repository on GitHub solely for the purpose of submitting
+      pull requests back to the original repository. Forks may not be used
+      as independent projects or distributed separately.
+
+────────────────────────────────────────────────────────────────────────────────
+
+3. RESTRICTIONS
+
+   You may NOT, without prior written permission from the Licensor:
+
+   a) MODIFY, adapt, alter, translate, or create Derivative Works based on
+      the Software for any purpose other than submitting contributions back
+      to the original repository.
+
+   b) DISTRIBUTE, sublicense, lease, lend, rent, sell, or otherwise transfer
+      the Software or any portion thereof to any third party.
+
+   c) PUBLISH, upload, or make available the Software, or any modified version
+      of the Software, on any platform, app store, repository, website, or
+      distribution channel.
+
+   d) USE the Software, in whole or in part, for any Commercial Use, including
+      but not limited to:
+      - Selling the Software or any Derivative Work
+      - Including the Software in a paid product or service
+      - Using the Software to generate revenue directly or indirectly
+      - Offering the Software as part of a Software-as-a-Service (SaaS)
+
+   e) REMOVE, alter, or obscure any copyright notices, license texts,
+      attribution notices, or proprietary markings contained in the Software.
+
+   f) REVERSE ENGINEER, decompile, or disassemble the Software beyond what
+      is permitted by viewing the provided source code.
+
+   g) CLAIM ownership or authorship of the Software or any substantial
+      portion thereof.
+
+   h) USE the name, logo, or branding of "Win11 Launcher" or any confusingly
+      similar marks without prior written consent.
+
+────────────────────────────────────────────────────────────────────────────────
+
+4. CONTRIBUTIONS
+
+   Any contributions (pull requests, patches, suggestions, or other
+   submissions) made to this repository shall be subject to the following:
+
+   a) You retain copyright to your contributions, but You grant the Licensor
+      a perpetual, worldwide, non-exclusive, royalty-free, irrevocable license
+      to use, reproduce, modify, distribute, sublicense, and incorporate your
+      contributions into the Software.
+
+   b) You represent that your contributions are your original work and do not
+      infringe any third-party rights.
+
+────────────────────────────────────────────────────────────────────────────────
+
+5. INTELLECTUAL PROPERTY
+
+   All right, title, and interest in and to the Software, including but not
+   limited to all copyrights, patents, trade secrets, trademarks, and other
+   intellectual property rights, are and shall remain the exclusive property
+   of the Licensor.
+
+   This license does not grant You any rights to patents, trademarks, service
+   marks, or trade names of the Licensor.
+
+────────────────────────────────────────────────────────────────────────────────
+
+6. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+   OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+────────────────────────────────────────────────────────────────────────────────
+
+7. TERMINATION
+
+   a) This license is effective until terminated. Your rights under this
+      license will terminate automatically without notice if You fail to
+      comply with any term of this license.
+
+   b) Upon termination, You must immediately cease all use of the Software
+      and destroy all copies in Your possession or control.
+
+   c) The Licensor reserves the right to revoke this license at any time,
+      for any reason, with or without notice.
+
+────────────────────────────────────────────────────────────────────────────────
+
+8. GOVERNING LAW
+
+   This license shall be governed by and construed in accordance with the
+   laws of the jurisdiction in which the Licensor resides, without regard
+   to its conflict of law provisions.
+
+────────────────────────────────────────────────────────────────────────────────
+
+9. SEVERABILITY
+
+   If any provision of this license is held to be unenforceable or invalid,
+   such provision shall be modified to the minimum extent necessary to make
+   it enforceable, and the remaining provisions shall continue in full force
+   and effect.
+
+────────────────────────────────────────────────────────────────────────────────
+
+10. ENTIRE AGREEMENT
+
+    This license constitutes the entire agreement between You and the Licensor
+    regarding the Software and supersedes all prior agreements, understandings,
+    and communications, whether written or oral.
+
+────────────────────────────────────────────────────────────────────────────────
+
+For licensing inquiries, commercial use requests, or permissions beyond the
+scope of this license, please contact the Licensor through the repository's
+issue tracker or discussion board.

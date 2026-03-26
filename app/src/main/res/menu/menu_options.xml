@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/opt_show_hidden"
+        android:title="Show hidden files"
+        android:checkable="true" />
+    <item android:id="@+id/opt_show_extensions"
+        android:title="Show file extensions"
+        android:checkable="true" />
+    <item android:id="@+id/opt_show_sidebar"
+        android:title="Show navigation pane"
+        android:checkable="true" />
+    <item android:id="@+id/opt_new_folder"
+        android:title="New folder" />
+    <item android:id="@+id/opt_refresh"
+        android:title="Refresh" />
+    <item android:id="@+id/opt_select_all"
+        android:title="Select all" />
+</menu>

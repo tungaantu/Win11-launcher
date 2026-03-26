@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/ripple_file_item"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="4dp">
+
+    <ImageView
+        android:id="@+id/fileIcon"
+        android:layout_width="20dp"
+        android:layout_height="20dp" />
+
+    <TextView
+        android:id="@+id/fileName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_weight="3"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/fm_text_primary"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/fileDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:singleLine="true"
+        android:textColor="@color/fm_text_secondary"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/fileType"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:singleLine="true"
+        android:textColor="@color/fm_text_secondary"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/fileInfo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="end"
+        android:singleLine="true"
+        android:textColor="@color/fm_text_secondary"
+        android:textSize="11sp" />
+</LinearLayout>

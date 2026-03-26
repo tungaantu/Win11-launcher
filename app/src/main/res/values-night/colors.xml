@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- File Manager colors (Dark theme) -->
+    <color name="fm_background">#FF1E1E1E</color>
+    <color name="fm_titlebar">#FF1F1F1F</color>
+    <color name="fm_toolbar">#FF282828</color>
+    <color name="fm_side_panel">#FF252525</color>
+    <color name="fm_content">#FF202020</color>
+    <color name="fm_statusbar">#FF252525</color>
+    <color name="fm_separator">#33FFFFFF</color>
+    <color name="fm_address_bar_bg">#FF333333</color>
+    <color name="fm_border">#44FFFFFF</color>
+    <color name="fm_selected">#330078D4</color>
+    <color name="fm_text_primary">#FFFFFFFF</color>
+    <color name="fm_text_secondary">#B3FFFFFF</color>
+    <color name="fm_text_tertiary">#66FFFFFF</color>
+    <color name="fm_card_bg">#FF2D2D2D</color>
+    <color name="fm_drive_bar_track">#FF404040</color>
+    <color name="fm_drive_bar_fill">#FF0078D4</color>
+    <color name="fm_drive_bar_warning">#FFFF8C00</color>
+    <color name="fm_icon_tint">#FFB0B0B0</color>
+</resources>

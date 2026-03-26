@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="40dp"
+    android:layout_height="40dp"
+    android:layout_margin="2dp"
+    android:background="?attr/selectableItemBackgroundBorderless">
+
+    <ImageView
+        android:id="@+id/taskbarAppIcon"
+        android:layout_width="@dimen/taskbar_app_icon_size"
+        android:layout_height="@dimen/taskbar_app_icon_size"
+        android:layout_gravity="center" />
+</FrameLayout>

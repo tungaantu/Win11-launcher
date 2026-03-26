@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fm_background"
+    android:orientation="vertical">
+
+    <!-- Title bar (Windows 11 style) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@color/fm_titlebar"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_this_pc"
+            android:layout_marginEnd="8dp" />
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="This PC"
+            android:textColor="@color/fm_text_primary"
+            android:textSize="12sp" />
+
+        <!-- Window controls -->
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:src="@drawable/ic_minimize"
+            app:tint="@color/fm_text_secondary" />
+
+        <ImageView
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:src="@drawable/ic_maximize"
+            app:tint="@color/fm_text_secondary" />
+
+        <ImageView
+            android:id="@+id/btnClose"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/ripple_close_button"
+            android:padding="8dp"
+            android:src="@drawable/ic_close"
+            app:tint="@color/fm_text_secondary" />
+    </LinearLayout>
+
+    <!-- Toolbar -->
+    <LinearLayout
+        android:id="@+id/toolbarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@color/fm_toolbar"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/ripple_toolbar_button"
+            android:padding="6dp"
+            android:src="@drawable/ic_chevron_left"
+            app:tint="@color/fm_text_primary" />
+
+        <ImageView
+            android:id="@+id/btnUp"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="2dp"
+            android:background="@drawable/ripple_toolbar_button"
+            android:padding="6dp"
+            android:src="@drawable/ic_arrow_up"
+            app:tint="@color/fm_text_primary" />
+
+        <!-- Home button -->
+        <ImageView
+            android:id="@+id/btnHome"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="2dp"
+            android:background="@drawable/ripple_toolbar_button"
+            android:padding="6dp"
+            android:src="@drawable/ic_this_pc"
+            android:contentDescription="This PC" />
+
+        <!-- Address bar -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_address_bar"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="10dp">
+
+            <ImageView
+                android:id="@+id/pathIcon"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:src="@drawable/ic_this_pc"
+                android:layout_marginEnd="6dp" />
+
+            <TextView
+                android:id="@+id/pathText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="start"
+                android:singleLine="true"
+                android:text="This PC"
+                android:textColor="@color/fm_text_primary"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- View button -->
+        <ImageView
+            android:id="@+id/btnView"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/ripple_toolbar_button"
+            android:padding="6dp"
+            android:src="@drawable/ic_view_mode"
+            app:tint="@color/fm_text_primary"
+            android:contentDescription="View" />
+
+        <!-- Sort button -->
+        <ImageView
+            android:id="@+id/btnSort"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="2dp"
+            android:background="@drawable/ripple_toolbar_button"
+            android:padding="6dp"
+            android:src="@drawable/ic_sort"
+            app:tint="@color/fm_text_primary"
+            android:contentDescription="Sort" />
+
+        <!-- Options button -->
+        <ImageView
+            android:id="@+id/btnOptions"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="2dp"
+            android:background="@drawable/ripple_toolbar_button"
+            android:padding="6dp"
+            android:src="@drawable/ic_more_options"
+            app:tint="@color/fm_text_primary"
+            android:contentDescription="Options" />
+    </LinearLayout>
+
+    <!-- Content area: Always-visible sidebar + main content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <!-- Side navigation panel -->
+        <ScrollView
+            android:id="@+id/sidePanel"
+            android:layout_width="160dp"
+            android:layout_height="match_parent"
+            android:background="@color/fm_side_panel"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <!-- Home (This PC) -->
+                <LinearLayout
+                    android:id="@+id/navThisPc"
+                    android:layout_width="match_parent"
+                    android:layout_height="34dp"
+                    android:background="@drawable/ripple_nav_item"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="8dp">
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:src="@drawable/ic_this_pc" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:text="This PC"
+                        android:textColor="@color/fm_text_primary"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <!-- Quick Access header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="8dp"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="4dp"
+                    android:text="Quick access"
+                    android:textColor="@color/fm_text_secondary"
+                    android:textSize="11sp" />
+
+                <LinearLayout
+                    android:id="@+id/quickAccessContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <!-- Separator -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="8dp"
+                    android:layout_marginHorizontal="8dp"
+                    android:background="@color/fm_separator" />
+
+                <!-- Drives header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="8dp"
+                    android:paddingBottom="4dp"
+                    android:text="Drives"
+                    android:textColor="@color/fm_text_secondary"
+                    android:textSize="11sp" />
+
+                <LinearLayout
+                    android:id="@+id/drivesContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Draggable divider -->
+        <View
+            android:id="@+id/sidePanelDivider"
+            android:layout_width="12dp"
+            android:layout_height="match_parent"
+            android:background="@color/fm_separator"
+            android:paddingHorizontal="4dp" />
+
+        <!-- Main content area -->
+        <FrameLayout
+            android:id="@+id/mainContent"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/fm_content">
+
+            <!-- This PC Home View (drives + folders) -->
+            <ScrollView
+                android:id="@+id/homeView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scrollbars="none"
+                android:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingVertical="16dp">
+
+                    <!-- Devices and drives header -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="20dp"
+                        android:paddingBottom="8dp"
+                        android:text="Devices and drives"
+                        android:textColor="@color/fm_text_primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/drivesList"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:nestedScrollingEnabled="false"
+                        android:overScrollMode="never" />
+
+                    <!-- Folders section header -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="20dp"
+                        android:paddingTop="24dp"
+                        android:paddingBottom="8dp"
+                        android:text="Folders"
+                        android:textColor="@color/fm_text_primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:id="@+id/foldersContainer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="16dp" />
+                </LinearLayout>
+            </ScrollView>
+
+            <!-- File browser view -->
+            <FrameLayout
+                android:id="@+id/browserView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/fileList"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:padding="4dp" />
+
+                <!-- Empty state -->
+                <LinearLayout
+                    android:id="@+id/emptyView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <ImageView
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"
+                        android:alpha="0.4"
+                        android:src="@drawable/ic_folder"
+                        app:tint="@color/fm_text_tertiary" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="This folder is empty"
+                        android:textColor="@color/fm_text_tertiary"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </FrameLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Status bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:background="@color/fm_statusbar"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp">
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="@color/fm_text_tertiary"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/viewModeLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/fm_text_tertiary"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Win11 Core Colors -->
+    <color name="win11_accent">#FF0078D4</color>
+    <color name="win11_accent_light">#FF60CDFF</color>
+    <color name="win11_accent_dark">#FF005A9E</color>
+
+    <!-- Taskbar -->
+    <color name="win11_taskbar_bg">#E61C1C1C</color>
+    <color name="win11_taskbar_icon">#FFFFFFFF</color>
+    <color name="win11_taskbar_icon_inactive">#99FFFFFF</color>
+
+    <!-- Start Menu -->
+    <color name="win11_start_menu_bg">#F02D2D2D</color>
+    <color name="win11_start_menu_search_bg">#FF3B3B3B</color>
+    <color name="win11_start_menu_item_bg">#FF383838</color>
+    <color name="win11_start_menu_item_hover">#FF4A4A4A</color>
+    <color name="win11_start_menu_divider">#33FFFFFF</color>
+
+    <!-- Desktop -->
+    <color name="win11_desktop_text">#FFFFFFFF</color>
+    <color name="win11_desktop_text_shadow">#99000000</color>
+
+    <!-- All Apps -->
+    <color name="win11_all_apps_bg">#F0202020</color>
+    <color name="win11_all_apps_header">#FF0078D4</color>
+
+    <!-- Text -->
+    <color name="win11_text_primary">#FFFFFFFF</color>
+    <color name="win11_text_secondary">#B3FFFFFF</color>
+    <color name="win11_text_tertiary">#66FFFFFF</color>
+
+    <!-- File Manager colors (Light theme) -->
+    <color name="fm_background">#FFFFFFFF</color>
+    <color name="fm_titlebar">#FFF3F3F3</color>
+    <color name="fm_toolbar">#FFF9F9F9</color>
+    <color name="fm_side_panel">#FFF3F3F3</color>
+    <color name="fm_content">#FFFFFFFF</color>
+    <color name="fm_statusbar">#FFF3F3F3</color>
+    <color name="fm_separator">#1A000000</color>
+    <color name="fm_address_bar_bg">#FFEBEBEB</color>
+    <color name="fm_border">#FFE0E0E0</color>
+    <color name="fm_selected">#330078D4</color>
+    <color name="fm_text_primary">#FF1A1A1A</color>
+    <color name="fm_text_secondary">#FF606060</color>
+    <color name="fm_text_tertiary">#FF9E9E9E</color>
+    <color name="fm_card_bg">#FFF6F6F6</color>
+    <color name="fm_drive_bar_track">#FFE0E0E0</color>
+    <color name="fm_drive_bar_fill">#FF0078D4</color>
+    <color name="fm_drive_bar_warning">#FFFF8C00</color>
+    <color name="fm_icon_tint">#FF5F6368</color>
+
+    <!-- System -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

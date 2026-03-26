@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/view_extra_large_icons"
+        android:title="Extra large icons" />
+    <item android:id="@+id/view_large_icons"
+        android:title="Large icons" />
+    <item android:id="@+id/view_medium_icons"
+        android:title="Medium icons" />
+    <item android:id="@+id/view_small_icons"
+        android:title="Small icons" />
+    <item android:id="@+id/view_list"
+        android:title="List" />
+    <item android:id="@+id/view_details"
+        android:title="Details" />
+    <item android:id="@+id/view_tiles"
+        android:title="Tiles" />
+</menu>

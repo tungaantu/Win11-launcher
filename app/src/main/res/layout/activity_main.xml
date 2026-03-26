@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="false"
+    tools:context=".LauncherActivity">
+
+    <!-- Desktop area with wallpaper -->
+    <ImageView
+        android:id="@+id/wallpaperView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+
+    <!-- Desktop click area with icons -->
+    <FrameLayout
+        android:id="@+id/desktopArea"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="@dimen/taskbar_height"
+        android:paddingStart="16dp">
+
+        <FrameLayout
+            android:id="@+id/desktopIconsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- File Manager desktop icon -->
+            <LinearLayout
+                android:id="@+id/desktopFileManager"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/ripple_desktop_icon"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:src="@drawable/ic_this_pc" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center"
+                    android:maxLines="2"
+                    android:shadowColor="@color/win11_desktop_text_shadow"
+                    android:shadowDx="1"
+                    android:shadowDy="1"
+                    android:shadowRadius="2"
+                    android:text="This PC"
+                    android:textColor="@color/win11_desktop_text"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Widgets overlay (top-right) -->
+        <include layout="@layout/layout_widgets" />
+
+    </FrameLayout>
+
+    <!-- Start Menu overlay (redesigned) -->
+    <LinearLayout
+        android:id="@+id/startMenuContainer"
+        android:layout_width="380dp"
+        android:layout_height="520dp"
+        android:layout_gravity="center_horizontal|bottom"
+        android:layout_marginBottom="56dp"
+        android:background="@drawable/bg_start_menu"
+        android:clipChildren="true"
+        android:clipToOutline="true"
+        android:elevation="12dp"
+        android:orientation="vertical"
+        android:visibility="gone"
+        tools:visibility="visible">
+
+        <!-- Top section with search -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="28dp"
+            android:paddingTop="28dp"
+            android:paddingBottom="8dp">
+
+            <!-- Search Bar with glow accent -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="40dp">
+
+                <EditText
+                    android:id="@+id/startSearchBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_search_bar_accent"
+                    android:drawableStart="@drawable/ic_search"
+                    android:drawablePadding="10dp"
+                    android:hint="@string/search_hint"
+                    android:imeOptions="actionSearch"
+                    android:inputType="text"
+                    android:paddingHorizontal="14dp"
+                    android:textColor="@color/win11_text_primary"
+                    android:textColorHint="@color/win11_text_tertiary"
+                    android:textSize="13sp" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Pinned Section Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="28dp"
+            android:paddingTop="12dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/pinned"
+                android:textColor="@color/win11_text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btnAllApps"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:background="@drawable/bg_pill_button"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:text="@string/all_apps"
+                android:textColor="@color/win11_text_primary"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <!-- Pinned Apps Grid -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/pinnedAppsGrid"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:overScrollMode="never"
+            android:paddingHorizontal="20dp" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginHorizontal="28dp"
+            android:background="@color/win11_start_menu_divider" />
+
+        <!-- Recommended Section Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="28dp"
+            android:paddingTop="10dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/recommended"
+                android:textColor="@color/win11_text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btnMore"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:background="@drawable/bg_pill_button"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:text="@string/more"
+                android:textColor="@color/win11_text_primary"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <!-- Recommended Apps List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recommendedList"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginTop="4dp"
+            android:clipToPadding="false"
+            android:overScrollMode="never"
+            android:paddingHorizontal="20dp" />
+
+        <!-- Bottom Bar: User + Power -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_start_menu_bottom"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="28dp">
+
+            <!-- User -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/ripple_app_item"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="4dp">
+
+                <ImageView
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:src="@drawable/ic_user"
+                    app:tint="@color/win11_text_secondary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:text="@string/user_name"
+                    android:textColor="@color/win11_text_primary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- Settings -->
+            <ImageView
+                android:id="@+id/btnSettings"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/ripple_app_item"
+                android:padding="6dp"
+                android:src="@drawable/ic_settings"
+                app:tint="@color/win11_text_secondary" />
+
+            <!-- Power -->
+            <ImageView
+                android:id="@+id/btnPower"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/ripple_app_item"
+                android:padding="6dp"
+                android:src="@drawable/ic_power"
+                app:tint="@color/win11_text_secondary" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Taskbar -->
+    <LinearLayout
+        android:id="@+id/taskbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/taskbar_height"
+        android:layout_gravity="bottom"
+        android:background="@drawable/bg_taskbar"
+        android:elevation="4dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/taskbar_padding_horizontal">
+
+        <!-- Left spacer for center alignment mode (hidden by default) -->
+        <View
+            android:id="@+id/taskbarLeftSpacer"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="0"
+            android:visibility="gone" />
+
+        <!-- Start button + Pinned taskbar apps -->
+        <LinearLayout
+            android:id="@+id/taskbarAppsGroup"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Start Button -->
+            <ImageView
+                android:id="@+id/btnStart"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="8dp"
+                android:src="@drawable/ic_win_start" />
+
+            <!-- Search Icon -->
+            <ImageView
+                android:id="@+id/btnTaskbarSearch"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="8dp"
+                android:src="@drawable/ic_search"
+                app:tint="@color/win11_taskbar_icon" />
+
+            <!-- Widgets Icon -->
+            <ImageView
+                android:id="@+id/btnTaskbarWidgets"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:padding="8dp"
+                android:src="@drawable/ic_widgets"
+                app:tint="@color/win11_taskbar_icon" />
+
+            <!-- Pinned Taskbar Apps -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/taskbarApps"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal" />
+        </LinearLayout>
+
+        <!-- System Tray Right -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_vertical|end"
+            android:orientation="horizontal"
+            android:paddingEnd="4dp">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginEnd="6dp"
+                android:src="@drawable/ic_wifi"
+                app:tint="@color/win11_taskbar_icon" />
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginEnd="8dp"
+                android:src="@drawable/ic_battery"
+                app:tint="@color/win11_taskbar_icon" />
+
+            <TextView
+                android:id="@+id/clockText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/win11_taskbar_icon"
+                android:textSize="12sp"
+                tools:text="10:30\n3/26/2026" />
+        </LinearLayout>
+    </LinearLayout>
+
+</FrameLayout>

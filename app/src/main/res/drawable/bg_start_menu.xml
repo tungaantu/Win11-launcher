@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base dark layer -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#E8242424" />
+            <corners android:radius="@dimen/start_menu_corner_radius" />
+        </shape>
+    </item>
+    <!-- Subtle top gradient for depth -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#0DFFFFFF"
+                android:endColor="#00000000"
+                android:angle="270" />
+            <corners android:radius="@dimen/start_menu_corner_radius" />
+        </shape>
+    </item>
+    <!-- Fine border -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000" />
+            <corners android:radius="@dimen/start_menu_corner_radius" />
+            <stroke
+                android:width="0.5dp"
+                android:color="#22FFFFFF" />
+        </shape>
+    </item>
+</layer-list>

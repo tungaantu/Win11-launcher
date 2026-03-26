@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Win11 Launcher</string>
+    <string name="start">Start</string>
+    <string name="search_hint">Type here to search</string>
+    <string name="pinned">Pinned</string>
+    <string name="all_apps">All apps ></string>
+    <string name="recommended">Recommended</string>
+    <string name="more">More ></string>
+    <string name="power">Power</string>
+    <string name="user_name">User</string>
+    <string name="no_apps">No apps found</string>
+</resources>
